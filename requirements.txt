@@ -1,0 +1,10 @@
+backports.tarfile==1.2.0
+importlib-metadata==8.0.0
+jaraco.collections==5.1.0
+mkdocs-awesome-pages-plugin==2.10.1
+mkdocs-macros-plugin==1.5.0
+mkdocs-material==9.7.0
+pip-chill==1.0.3
+pip-tools==7.5.2
+pipreqs==0.4.13
+tomli==2.0.1

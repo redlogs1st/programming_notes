@@ -1,0 +1,26 @@
+site_name: My Programming Tutorials
+
+theme:
+  name: material
+  features:
+    - navigation.tabs      # Mỗi chủ đề (C#, Python, JS) thành 1 tab riêng
+    - navigation.sections  # Chia section rõ ràng trong sidebar
+    - navigation.indexes   # Dùng index.md làm trang gốc cho mỗi thư mục
+  palette:
+    - scheme: default
+    - scheme: slate        # Có thêm dark mode
+
+# Phần mở rộng Markdown để highlight code đẹp
+markdown_extensions:
+  - codehilite:
+      linenums: false
+  - pymdownx.highlight:
+      anchor_linenums: true
+      linenums: false
+      use_pygments: true
+      pygments_style: dracula   # Bạn có thể đổi: monokai, material, one-dark, ...
+  - pymdownx.superfences
+
+plugins:
+  - search
+  - awesome-pages

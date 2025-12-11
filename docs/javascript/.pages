@@ -1,0 +1,5 @@
+title: JavaScript
+nav:
+  - index.md
+  - dom.md
+  - async.md
